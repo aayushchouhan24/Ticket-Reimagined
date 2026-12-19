@@ -1,6 +1,29 @@
 # Ticket Reimagined
 
-Part of [UI Components](https://github.com/aayushchouhan24/ui-components). Every push to main rebuilds it there.
+**Three.js experiment**
 
-    npm install
-    npm run dev
+![Ticket Reimagined](preview.webp)
+
+**Live:** https://aayushchouhan-ui.vercel.app/components/ticket-reimagined/
+
+A stack of 3D event tickets that fly in, fan out and bend, with animated lights. Loops; click to replay.
+
+## Built with
+
+Three.js, GSAP, webpack, GLSL, lil-gui
+
+## Run locally
+
+```bash
+npm install
+npm start
+npm run build   # production build
+```
+
+## Part of UI Components
+
+Shown with the rest of my effects at [aayushchouhan-ui.vercel.app](https://aayushchouhan-ui.vercel.app). The workflow in `.github/workflows/sync-ui-components.yml` rebuilds it there on every push to `main`.
+
+---
+
+By [Aayush Chouhan](https://github.com/aayushchouhan24)
